@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Nova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="login-shell">
+    <section class="visual-panel" aria-label="Welcome message">
+      <div class="brand"><span class="brand-mark">N</span> nova</div>
+      <div class="visual-copy">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Your next chapter starts here.</h1>
+        <p>Sign in to continue building something great.</p>
+      </div>
+      <div class="visual-footer">Simple. Secure. Made for you.</div>
+    </section>
+
+    <section class="form-panel">
+      <div class="form-wrap">
+        <p class="mobile-brand"><span class="brand-mark">N</span> nova</p>
+        <p class="eyebrow">YOUR ACCOUNT</p>
+        <h2>Welcome back</h2>
+        <p class="muted">Enter your details to sign in to your account.</p>
+
+        <form id="loginForm">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+          <div class="password-heading">
+            <label for="password">Password</label>
+            <button class="text-button" type="button" id="togglePassword">Show</button>
+          </div>
+          <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required minlength="6">
+
+          <div class="form-options">
+            <label class="remember"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="#forgot" class="small-link">Forgot password?</a>
+          </div>
+          <button class="submit-button" type="submit">Sign in</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+        <p class="signup">Don't have an account? <a href="#signup">Create account</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
